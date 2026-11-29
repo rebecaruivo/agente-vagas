@@ -46,8 +46,19 @@
 |---|---|
 | 2026-01-01 | Kotlin |
 
+## Endereços (pode ter mais de um)
+| Apelido | Cidade/UF | CEP | Endereço completo | Principal? |
+|---|---|---|---|---|
+| sp | São Paulo/SP | 00000-000 | Rua Exemplo, 100 — Bairro | sim |
+| interior | Campinas/SP | 00000-000 | Av. Exemplo, 200 — Bairro | não |
+Regra de escolha: use o endereço na **mesma cidade** da vaga; se não houver, o do **mesmo estado**; se não houver (ou a vaga for remota), o **principal**.
+
+## Documentos (só usados se autorizados em perfil/config.json)
+- CPF: 000.000.000-00
+- RG: 00.000.000-0 · Data de nascimento: dd/mm/aaaa
+
 ## Dados para formulários
 - Localização exigida → responder que mora no local (se for a política da pessoa).
 - Pretensão salarial → média de mercado do cargo.
 - Diversidade (opcional): como a pessoa quer responder.
-- CPF, RG, endereço, nascimento: a pessoa preenche.
+- CPF, RG e nascimento: preencher só se `autorizacoes` em perfil/config.json permitir; senão, a pessoa preenche.

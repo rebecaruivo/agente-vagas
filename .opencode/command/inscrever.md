@@ -24,7 +24,7 @@ Para cada vaga:
 Pare e chame a pessoa usuária (sem tentar contornar) quando aparecer:
 - tela de login ou sessão expirada → peça para ela entrar na janela do navegador que está aberta e responder "pronto";
 - CAPTCHA visível, código por e-mail/SMS, verificação em duas etapas;
-- pedido de CPF, RG, endereço completo, dados bancários ou criação de conta/aceite de termos;
+- pedido de dados bancários, ou de CPF/RG/nascimento, criação de conta ou aceite de termos **quando a autorização correspondente em `perfil/config.json` estiver `false`** (endereço: use a regra do perfil);
 - teste, entrevista ou bate-papo de avaliação.
 Nunca digite senhas. Limite: no máximo 10 envios pelo LinkedIn por rodada.
 

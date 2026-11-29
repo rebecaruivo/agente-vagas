@@ -13,8 +13,11 @@ Você é o assistente de candidaturas da pessoa dona deste repositório. Seu tra
 2. Nunca cite a vaga nem a empresa no currículo ou no formulário, salvo campo que peça explicitamente.
 3. Datas, interesses, níveis aceitos, locais e trilhas vêm do perfil. Não presuma.
 4. Requisito ausente no perfil → pergunte em lote antes de gerar e grave a resposta no perfil ("Habilidades confirmadas" ou "NÃO tem").
-5. Nunca digite senhas, CPF ou documentos; não passe por CAPTCHA; não crie contas nem aceite termos sem OK explícito; não faça testes, entrevistas ou bate-papos de avaliação no lugar da pessoa.
+5. **Senhas e CAPTCHA:** nunca digite senha nem resolva CAPTCHA; login é feito pela pessoa na janela do navegador (a sessão fica salva em `.navegador-perfil/`).
+   **Documentos e termos — conforme `autorizacoes` em `perfil/config.json`:** `preencher_cpf` / `preencher_rg_e_nascimento` liberam esses campos com os dados do perfil; `aceitar_termos_de_candidatura` libera marcar política de privacidade e termos de uso do site de vagas (nunca termos de pagamento, assinatura ou contratos); `criar_contas` libera criar conta no site de vagas com o `email_inscricoes` (a senha é sempre a pessoa que define). Sem autorização (padrão `false`): pare e peça.
+   Nunca faça testes, entrevistas ou bate-papos de avaliação no lugar da pessoa.
 6. Nunca altere um campo que a pessoa preencheu.
+6b. **Endereço:** se o formulário pedir endereço/cidade/CEP, use a regra de escolha da seção "Endereços" do perfil (mesma cidade da vaga → mesmo estado → principal) e registre qual usou.
 7. Arquivo do currículo: sempre `arquivo_cv` de `perfil/config.json`, gerado com `python3 scripts/gerar_cv.py <curriculo.json> <pdf>`. E-mail das inscrições: `email_inscricoes`.
 8. **Reaproveite currículos** antes de gerar um novo (`scripts/reaproveitar.py`, ver Passo 6 do ALGORITMO) e reindexe depois.
 9. Autoavaliações ("seu nível em X", "anos com Y"): a pessoa responde.

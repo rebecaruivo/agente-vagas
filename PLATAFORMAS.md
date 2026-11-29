@@ -27,6 +27,13 @@ O navegador do opencode usa o perfil `.navegador-perfil/`, que guarda cookies. N
 ## Gupy
 - Em navegador automatizado o app de candidatura costuma ficar em branco. Tente uma vez; se ficar em branco, deixe a vaga "pronta para enviar" para a pessoa usuária.
 
+## Login uma vez, vale para as próximas
+O navegador (MCP Playwright) usa o perfil persistente `.navegador-perfil/`: cookies e sessões ficam salvos entre rodadas. Quando um site pedir login, o agente para, a pessoa entra na janela aberta e responde "pronto"; nas próximas vagas daquele site a sessão já está ativa (até expirar).
+
+## Endereço, CPF e termos
+- Endereço: regra da seção "Endereços" do perfil. CEP costuma autocompletar rua e bairro: confira.
+- CPF/RG/nascimento e termos: só com `autorizacoes` em `perfil/config.json`.
+
 ## Sites próprios
 - Se pedir criação de conta, código por e-mail ou aceite de termos: parar e chamar a pessoa usuária.
 

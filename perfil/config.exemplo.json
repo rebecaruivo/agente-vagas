@@ -3,5 +3,11 @@
   "arquivo_cv": "Curriculo_Ana_Exemplo.pdf",
   "email_inscricoes": "ana@exemplo.com",
   "portfolio": "https://github.com/anaexemplo",
-  "limite_envios_linkedin_por_rodada": 10
+  "limite_envios_linkedin_por_rodada": 10,
+  "autorizacoes": {
+    "preencher_cpf": false,
+    "preencher_rg_e_nascimento": false,
+    "aceitar_termos_de_candidatura": false,
+    "criar_contas": false
+  }
 }
