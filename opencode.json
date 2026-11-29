@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "navegador": {
+      "type": "local",
+      "command": [
+        "npx", "-y", "@playwright/mcp@latest",
+        "--user-data-dir", "./.navegador-perfil",
+        "--viewport-size", "1280,900"
+      ],
+      "enabled": true
+    }
+  }
+}

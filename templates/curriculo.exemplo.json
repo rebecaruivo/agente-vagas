@@ -1,0 +1,21 @@
+{
+ "name": "Ana Exemplo",
+ "contact": "(11) 90000-0000 · ana@exemplo.com · linkedin.com/in/ana-exemplo · github.com/anaexemplo · São Paulo, SP",
+ "sections": [
+  {"title": "Resumo", "items": [{"text": "Estudante de Ciência da Computação que constrói aplicações com IA de ponta a ponta e mede se funcionam. Estagiária de desenvolvimento num time ágil, com histórico de liderança em projetos de extensão."}]},
+  {"title": "Formação", "items": [{"head": "**Bacharelado em Ciência da Computação** — Universidade Exemplo", "date": "fev/2023 – dez/2027", "bullets": []}]},
+  {"title": "Experiência", "items": [
+   {"head": "**Estagiária de Desenvolvimento** — Empresa Exemplo", "date": "mar/2025 – atual", "bullets": [
+    "Desenvolvi APIs REST em Python num time Scrum, com testes automatizados e Git/GitHub.",
+    "Participei de dailies e plannings com o cliente, traduzindo pedidos em histórias técnicas."]}]},
+  {"title": "Projetos", "items": [
+   {"head": "**Assistente com RAG** — github.com/anaexemplo/assistente", "date": "2026", "bullets": [
+    "Chat que responde só com base em documentos e cita a fonte; qualidade medida com evals."]}]},
+  {"title": "Liderança", "items": [
+   {"head": "**Coordenadora** — Projeto de extensão Exemplo", "date": "2024 – 2025", "bullets": ["Coordenei 8 voluntários e o calendário de oficinas."]}]},
+  {"title": "Competências", "items": [
+   {"skill": "Programação", "value": "Python, SQL (básico), APIs REST, Git/GitHub"},
+   {"skill": "IA", "value": "LLMs, RAG, evals, engenharia de prompts"},
+   {"skill": "Idiomas", "value": "Português (nativo), Inglês avançado"}]}
+ ]
+}

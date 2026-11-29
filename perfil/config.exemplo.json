@@ -1,0 +1,7 @@
+{
+  "nome": "Ana Exemplo",
+  "arquivo_cv": "Curriculo_Ana_Exemplo.pdf",
+  "email_inscricoes": "ana@exemplo.com",
+  "portfolio": "https://github.com/anaexemplo",
+  "limite_envios_linkedin_por_rodada": 10
+}

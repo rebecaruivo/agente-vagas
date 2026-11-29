@@ -1,0 +1,16 @@
+# Dados pessoais — nunca vão para o repositório
+perfil/perfil.md
+perfil/config.json
+config/busca.md
+candidaturas/*
+!candidaturas/.gitkeep
+curriculos/*
+!curriculos/.gitkeep
+*.pdf
+!templates/teste.pdf
+*.docx
+# Navegador e ambiente
+.navegador-perfil/
+.venv/
+.opencode/node_modules/
+*.pyc
